@@ -1,0 +1,179 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title> Ida's Corner</title>
+  
+  <!--css-->
+  <link rel="stylesheet" href="style.css"/>
+
+  <!--Google font-->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!--Font Awesome-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container nav-container">
+      <div class="nav-left">
+        <div class="logo">
+          <i class="fa-solid fa-utensils"></i>
+          <h1>Ida's Corner</h1>
+        </div>
+
+    <nav>
+      <a href="index.html" class="active">RECIPES</a>
+      <a href="pages/breakfast.html">BREAKFAST</a>
+      <a href="pages/lunch.html">LUNCH</a>
+      <a href="pages/dinner.html">DINNER</a>
+    </nav>
+      </div>
+      <div class="nav-right">
+        <a href="subscribe.html" class="btn-subscribe">SUBSCRIBE</a>
+      </div>
+    </div>
+
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+
+    <div class="hero-text">
+      <span class="tag">#1 Food Blog Platform</span>
+
+      <h1>
+        Discover <br>
+        Delicious <span>Recipes</span>
+      </h1>
+
+      <p>
+        Find easy, tasty, and homemade meals from all around the world.
+      </p>
+
+      <div class="hero-buttons">
+        <button class="primary-btn">Start Cooking</button>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=1200&auto=format&fit=crop" alt="Food">
+    </div>
+
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="categories">
+
+    <div class="section-title">
+      <h2>Popular Categories</h2>
+      <p>Explore different kinds of delicious meals</p>
+    </div>
+
+    <div class="category-grid">
+
+      <a href="pages/breakfast.html" class="category-card" aria-label="Breakfast category">
+        <img src="https://cdn-icons-png.flaticon.com/512/5787/5787016.png" alt="Breakfast icon">
+        <h3>BREAKFAST</h3>
+      </a>
+
+      <a href="pages/lunch.html" class="category-card" aria-label="Lunch category">
+        <img src="https://cdn-icons-png.flaticon.com/512/2515/2515183.png" alt="Lunch icon">
+        <h3>LUNCH</h3>
+      </a>
+
+      <a href="pages/dinner.html" class="category-card" aria-label="Dinner category">
+        <img src="https://cdn-icons-png.flaticon.com/512/1046/1046784.png" alt="Dinner icon">
+        <h3>DINNER</h3>
+      </a>
+
+    </div>
+
+  </section>
+
+  <!-- RECIPES -->
+  <section class="recipes">
+
+    <div class="section-title">
+      <h2>Featured Recipes</h2>
+      <p>Handpicked recipes you’ll love</p>
+    </div>
+
+    <div class="recipe-grid">
+
+      <div class="recipe-card">
+        <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?q=80&w=1200&auto=format&fit=crop">
+
+        <div class="recipe-content">
+          <h3>Creamy Pasta</h3>
+          <p>Rich creamy pasta with parmesan and herbs.</p>
+
+          <div class="recipe-info">
+            <span>25 mins</span>
+            <span>⭐ 4.9</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="recipe-card">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=1200&auto=format&fit=crop">
+
+        <div class="recipe-content">
+          <h3>Cheese Pizza</h3>
+          <p>Fresh oven-baked pizza with mozzarella cheese.</p>
+
+          <div class="recipe-info">
+            <span>30 mins</span>
+            <span>⭐ 4.8</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="recipe-card">
+        <img src="https://images.unsplash.com/photo-1562967916-eb82221dfb92?q=80&w=1200&auto=format&fit=crop">
+
+        <div class="recipe-content">
+          <h3>KFC Chicken</h3>
+          <p>Crispy fried chicken with spicy flavor.</p>
+
+          <div class="recipe-info">
+            <span>40 mins</span>
+            <span>⭐ 5.0</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+
+    <div class="newsletter-box" onclick="window.location.href='subscribe.html'" role="button" tabindex="0" onkeypress="if(event.key==='Enter') window.location.href='subscribe.html'">
+      <h2>Get Weekly Recipes</h2>
+
+      <p>
+        Subscribe and receive delicious recipes every week.
+      </p>
+
+      <form>
+        <input type="email" placeholder="Enter your email">
+        <button type="button" onclick="window.location.href='subscribe.html'">Subscribe</button>
+      </form>
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <h3>Foodie.</h3>
+    <p>© 2026 All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
